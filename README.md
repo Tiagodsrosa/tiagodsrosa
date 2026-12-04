@@ -3,7 +3,7 @@
 
 
 
-### QA Engineer | Automação de Testes • Playwright • Cypress • API • SQL • IA aplicada à Qualidade
+### QA Engineer | Test Automation (Playwright & Cypress) | API & SQL | Quality Process | CTFL | IA aplicada à Qualidade
 
 
 
